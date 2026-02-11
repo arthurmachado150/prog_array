@@ -1,11 +1,11 @@
 
 function somaPares(valores){
+    let soma = 0
     for(let i = 0; i < 6; i++){
         if(valores[i] % 2 === 0){
             soma += valores[i]
         }
     }
-
     return soma
 }
 
