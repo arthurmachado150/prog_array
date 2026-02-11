@@ -16,7 +16,7 @@ function principal(){
 
     resultado = somaValores(listaNum)
 
-    console.log(`A soma dos valoresdo array é: ${resultado}`)
+    console.log(`A soma dos valores do array é: ${resultado}`)
 }
 
 principal()
